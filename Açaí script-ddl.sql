@@ -87,13 +87,12 @@ CREATE TABLE Produto (
 -- =====================================================================
 -- 6. TABELA PEDIDO
 -- Um cliente pode realizar varios pedidos (relacao 1:N).
--- Cada pedido guarda a data, o cliente, o atendente e o valor total.
+-- Cada pedido guarda a data, o status, o cliente e o atendente.
 -- idCliente e idFuncionario sao chaves estrangeiras (FK).
 -- =====================================================================
 CREATE TABLE Pedido (
     idPedido INT UNSIGNED NOT NULL PRIMARY KEY,
     dataPedido DATE NOT NULL,
-    valorTotal DECIMAL(10,2) NOT NULL CHECK (valorTotal > 0),
     statusPedido VARCHAR(20) NOT NULL DEFAULT 'Concluido',
     idCliente INT UNSIGNED NOT NULL,
     idFuncionario INT UNSIGNED NOT NULL,
