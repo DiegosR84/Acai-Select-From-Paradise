@@ -2,6 +2,7 @@
 -- PROJETO DE BANCO DE DADOS: ACAI SELECT FROM PARADISE
 -- DML - Povoamento Orientado a Cenarios Reais do Negocio
 -- Coerente com os dados base de trabalho.sql (minimo 5 registros/tabela)
+Alunos:Joao Lucas do Nascimento Lima e Diego Soares da Rocha
 -- =====================================================================
 
 USE AcaiSelectDB;
