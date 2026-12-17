@@ -26,3 +26,6 @@ Cada pedido realizado será registrado no banco de dados, contendo informações
 O sistema ajudará no controle da quantidade de produtos e ingredientes disponíveis, permitindo identificar quando determinado item estiver acabando e auxiliar na reposição.
 
 <img width="1317" height="892" alt="AcaiSelect drawio" src="https://github.com/user-attachments/assets/4e3f00f8-077e-445e-aa03-519c61e5bf14" />
+
+
+<img width="987" height="691" alt="Diagram MYSQL" src="https://github.com/user-attachments/assets/ad2fcc11-575d-45f8-be67-f28047da3e29" />
