@@ -25,3 +25,4 @@ Cada pedido realizado será registrado no banco de dados, contendo informações
 - Estoque:
 O sistema ajudará no controle da quantidade de produtos e ingredientes disponíveis, permitindo identificar quando determinado item estiver acabando e auxiliar na reposição.
 
+<img width="1317" height="892" alt="AcaiSelect drawio" src="https://github.com/user-attachments/assets/4e3f00f8-077e-445e-aa03-519c61e5bf14" />
